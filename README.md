@@ -59,7 +59,7 @@ The mathematical formulation and detailed analysis are presented in:
 
 > **A. Cunha Jr**, *The generalized Gaussian iterated map*, 2026.
 
-**Preprint:** [arXiv:XXXX.XXXXX](https://arxiv.org/), 
+**Preprint:** [Zenodo](https://doi.org/10.5281/zenodo.23575342), 
 
 **Preprint:** [ResearchGate](https://doi.org/10.13140/RG.2.2.33453.24804)
 
@@ -93,7 +93,8 @@ If **GaussMap** contributes to your research, please cite:
   author = {A. {Cunha~Jr}},
   title  = {The generalized {G}aussian iterated map},
   year   = {2026},
-  note   = {Preprint},
+  note   = {Zenodo},
+  doi    = {10.5281/zenodo.23575342},
 }
 ```
 
