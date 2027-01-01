@@ -1,16 +1,8 @@
-<script>
-window.MathJax = {
-  tex: {
-    inlineMath: [['$', '$'], ['\\(', '\\)']],
-    displayMath: [['$$', '$$']]
-  },
-  svg: {
-    fontCache: 'global'
-  }
-};
-</script>
+<meta http-equiv="Content-Security-Policy" content="base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="{{ '/assets/js/mathjax-config.js' | relative_url }}"></script>
 
 <script
   defer
-  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+  src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" integrity="sha384-KKWa9jJ1MZvssLeOoXG6FiOAZfAgmzsIIfw8BXwI9+kYm0lPCbC6yTQPBC00F1/L" crossorigin="anonymous">
 </script>
